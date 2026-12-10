@@ -101,6 +101,7 @@
         let
           pkgs = pkgsFor system;
           tools = toolsFor system;
+          cargoTarget = pkgs.stdenv.hostPlatform.rust.cargoEnvVarTarget;
         in
         {
           default = pkgs.mkShell {
@@ -134,6 +135,9 @@
               rustc
               rustfmt
               clippy
+              clang
+              mold
+              sccache
               pkg-config
               openssl
               ffmpeg
@@ -142,9 +146,11 @@
             ];
             shellHook = ''
               export REDPANDA_LAB_SHELL=1
-              export npm_config_cache="''${XDG_CACHE_HOME:-$HOME/.cache}/redpanda-lab/npm"
-              export CARGO_TARGET_DIR="''${XDG_CACHE_HOME:-$HOME/.cache}/redpanda-lab/cargo-target"
-              export CARGO_HOME="''${XDG_CACHE_HOME:-$HOME/.cache}/redpanda-lab/cargo"
+              export npm_config_cache="''${npm_config_cache:-''${XDG_CACHE_HOME:-$HOME/.cache}/redpanda-lab/npm}"
+              export CARGO_HOME="''${CARGO_HOME:-''${XDG_CACHE_HOME:-$HOME/.cache}/redpanda-lab/cargo}"
+              export RUSTC_WRAPPER="''${RUSTC_WRAPPER-sccache}"
+              export CARGO_TARGET_${cargoTarget}_LINKER="''${CARGO_TARGET_${cargoTarget}_LINKER:-clang}"
+              export CARGO_TARGET_${cargoTarget}_RUSTFLAGS="''${CARGO_TARGET_${cargoTarget}_RUSTFLAGS:--C link-arg=-fuse-ld=mold}"
             '';
           };
         }
