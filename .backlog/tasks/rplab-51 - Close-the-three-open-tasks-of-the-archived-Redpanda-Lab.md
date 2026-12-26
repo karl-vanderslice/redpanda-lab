@@ -1,10 +1,10 @@
 ---
 id: RPLAB-51
 title: Close the three open tasks of the archived Redpanda Lab
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-25T19:01:35Z'
-updated_date: '2026-12-26T04:30:38Z'
+updated_date: '2026-12-26T15:07:02Z'
 labels:
   - sweep-2026-12
   - backlog-triage
@@ -49,6 +49,12 @@ Filed as a draft by the discovery sweep of December 25, 2026. Nothing was change
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Karl has approved or rejected each listed closure
-- [ ] #2 Each approved task is closed with its prepared comment
+- [x] #1 Karl has approved or rejected each listed closure
+- [x] #2 Each approved task is closed with its prepared comment
 <!-- AC:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Closed 3 tasks: RPLAB-13, RPLAB-27 and RPLAB-35, archived with their prepared comments and Karl's approval of December 26, 2026 recorded on each. The first-pass interview document now says RPLAB-13 and RPLAB-27 were closed. No open task depends on them. Not verified and not planned: the optional Stripe and Square sandbox runs, which docs/labs/pos.md covers.
+<!-- SECTION:FINAL_SUMMARY:END -->

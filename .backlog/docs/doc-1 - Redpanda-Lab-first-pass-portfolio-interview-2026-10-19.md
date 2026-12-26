@@ -1,9 +1,9 @@
 ---
 id: doc-1
-title: 'Redpanda Lab first-pass portfolio interview, 2026-10-19'
+title: Redpanda Lab first-pass portfolio interview, 2026-10-19
 type: other
-created_date: '2026-10-19 16:28'
-updated_date: '2026-10-19 16:33'
+created_date: '2026-10-19T16:28:00Z'
+updated_date: '2026-12-26T15:06:04Z'
 ---
 # First-pass portfolio interview
 
@@ -39,7 +39,7 @@ Date: 2026-10-19. Karl supplied these answers through the parent Ezra interview 
 
 Redpanda Lab is a lab for Karl's own experiments and other learners. Its direction connects streaming fundamentals with working application patterns end to end. These answers do not select a new lab, a production blueprint, a release, or a runtime change. They do not narrow the project to broker-only tutorials.
 
-The current README describes real Redpanda brokers, fictional organizations, synthetic data, 16 lab entries, unauthenticated local development behavior, and destructive disposal. Those are existing source descriptions, not runtime proof from this interview. Existing architecture, guides, blueprints, and recorded task states remain intact. RPLAB-13 and RPLAB-27 are existing In Progress work, not interview owners or authority to run or complete them.
+The current README describes real Redpanda brokers, fictional organizations, synthetic data, 16 lab entries, unauthenticated local development behavior, and destructive disposal. Those are existing source descriptions, not runtime proof from this interview. Existing architecture, guides, blueprints, and recorded task states remain intact. RPLAB-13 and RPLAB-27 are existing In Progress work, not interview owners or authority to run or complete them. Both were closed on December 26, 2026.
 
 ## Later project definition
 
