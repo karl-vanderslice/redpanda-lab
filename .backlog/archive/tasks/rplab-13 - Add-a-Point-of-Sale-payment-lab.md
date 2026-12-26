@@ -4,8 +4,8 @@ title: Add a Point of Sale payment lab
 status: In Progress
 assignee:
   - '@omp'
-created_date: '2026-10-14 01:27'
-updated_date: '2026-10-14 17:06'
+created_date: '2026-10-14T01:27:00Z'
+updated_date: '2026-12-26T14:53:48Z'
 labels: []
 dependencies: []
 ordinal: 13000
@@ -37,3 +37,16 @@ Cash E2E passed 20261013T225207-2794742 and native browser checkout/refund passe
 
 Resumed verification confirms required server-side sandbox variables are absent (presence checked only, no secrets printed). Cash and replay proof remains retained. Criterion 2 stays unverified until real STRIPE_TEST_SECRET_KEY, SQUARE_SANDBOX_ACCESS_TOKEN and SQUARE_SANDBOX_LOCATION_ID are supplied through the documented private runtime configuration with explicit sandbox opt-in. No external call, live funds, fake provider success or acceptance-criterion waiver.
 <!-- SECTION:NOTES:END -->
+
+## Comments
+
+<!-- COMMENTS:BEGIN -->
+author: discovery sweep triage
+created: 2026-12-26T14:53:48Z
+
+---
+
+Closing: the lab is archived for reference. Cash checkout works and is tested; the optional Stripe and Square sandbox runs were never verified, and docs/labs/pos.md covers how to run them. This was an automated triage pass; it will be reopened if wrong. Evidence: The lab is archived and reference-only (Karl, 2026-11-13: not needed anymore), and the only open criterion needs Stripe and Square test credentials; however, Karl said in that same interview to leave this open. Karl approved this closure batch on December 26, 2026.
+
+---
+<!-- COMMENTS:END -->

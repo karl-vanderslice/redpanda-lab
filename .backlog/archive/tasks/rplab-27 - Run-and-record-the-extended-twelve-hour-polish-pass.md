@@ -3,8 +3,8 @@ id: RPLAB-27
 title: Run and record the extended twelve-hour polish pass
 status: In Progress
 assignee: []
-created_date: '2026-10-14 02:41'
-updated_date: '2026-10-14 17:41'
+created_date: '2026-10-14T02:41:00Z'
+updated_date: '2026-12-26T14:53:49Z'
 labels: []
 dependencies: []
 ordinal: 27000
@@ -42,6 +42,19 @@ Explicit resume requested. Recovered pause-reboot-handoff.md and preserved font 
 
 Actual date returned 2026-10-14T13:41:38-04:00 at the end of the resumed local/public verification pass. Original start and the verified twelve-hour checkpoint remain unchanged; the reboot pause is not counted as active work. All reachable source, branding, blueprint,gate, native browser and published documentation work is verified. Final replay inventory /home/karl/Projects/artifacts/redpanda-lab/2026-10-14/164304-ddf0ba84-3a03-41a0-980d-7f9170076b5c/index.md and append-only outcome /home/karl/Projects/ledger/redpanda-lab/2026-10-14/133717-2081191f-f3cb-44a5-8815-7f6a43960e64.md retain successes, failures/corrections and honest external limits. Criterion2 remains open solely for RPLAB-13 optional real Stripe/Square sandbox runtime: required credentials and opt-ins are absent. No acceptance waiver, provider fallback or fabricated completion.
 <!-- SECTION:NOTES:END -->
+
+## Comments
+
+<!-- COMMENTS:BEGIN -->
+author: discovery sweep triage
+created: 2026-12-26T14:53:49Z
+
+---
+
+Closing: the polish pass ran for over twelve hours and was published. The only gap is the optional Stripe and Square sandbox check from RPLAB-13, and the lab is now archived for reference. This was an automated triage pass; it will be reopened if wrong. Evidence: The release was published and its only open criterion waits on RPLAB-13; the lab is archived and reference-only, but Karl said on 2026-11-13 to leave this open. Karl approved this closure batch on December 26, 2026.
+
+---
+<!-- COMMENTS:END -->
 
 ## Final Summary
 
