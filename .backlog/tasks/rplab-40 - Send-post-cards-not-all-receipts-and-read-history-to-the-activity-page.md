@@ -1,7 +1,7 @@
 ---
-id: DRAFT-3
+id: RPLAB-40
 title: Send post cards, not all receipts and read history, to the activity page
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:00:57Z'
 labels:

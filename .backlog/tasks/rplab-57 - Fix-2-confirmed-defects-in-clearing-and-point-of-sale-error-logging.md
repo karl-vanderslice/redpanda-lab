@@ -1,7 +1,7 @@
 ---
-id: DRAFT-20
+id: RPLAB-57
 title: Fix 2 confirmed defects in clearing and point of sale error logging
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:54Z'
 labels:

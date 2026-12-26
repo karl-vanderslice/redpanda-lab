@@ -1,7 +1,7 @@
 ---
-id: DRAFT-25
+id: RPLAB-62
 title: Stop compiling Terraform from source on every GitHub Actions run
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:02:12Z'
 labels:

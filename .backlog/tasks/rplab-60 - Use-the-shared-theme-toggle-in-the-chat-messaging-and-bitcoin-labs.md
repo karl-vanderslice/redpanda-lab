@@ -1,7 +1,7 @@
 ---
-id: DRAFT-23
+id: RPLAB-60
 title: Use the shared theme toggle in the chat, messaging and bitcoin labs
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:02:04Z'
 labels:

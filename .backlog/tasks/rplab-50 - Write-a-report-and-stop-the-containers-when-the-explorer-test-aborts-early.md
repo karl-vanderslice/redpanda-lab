@@ -1,7 +1,7 @@
 ---
-id: DRAFT-13
+id: RPLAB-50
 title: Write a report and stop the containers when the explorer test aborts early
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:32Z'
 labels:

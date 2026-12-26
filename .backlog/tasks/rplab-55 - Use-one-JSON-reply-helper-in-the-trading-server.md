@@ -1,7 +1,7 @@
 ---
-id: DRAFT-18
+id: RPLAB-55
 title: Use one JSON reply helper in the trading server
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:48Z'
 labels:

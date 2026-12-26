@@ -1,7 +1,7 @@
 ---
-id: DRAFT-16
+id: RPLAB-53
 title: Move the repeated command queue of eight lab servers into one shared helper
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:41Z'
 labels:

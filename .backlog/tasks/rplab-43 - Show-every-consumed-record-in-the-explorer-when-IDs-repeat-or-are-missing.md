@@ -1,7 +1,7 @@
 ---
-id: DRAFT-6
+id: RPLAB-43
 title: Show every consumed record in the explorer when IDs repeat or are missing
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:08Z'
 labels:

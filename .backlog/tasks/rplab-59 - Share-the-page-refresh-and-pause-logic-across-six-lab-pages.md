@@ -1,7 +1,7 @@
 ---
-id: DRAFT-22
+id: RPLAB-59
 title: Share the page refresh and pause logic across six lab pages
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:02:01Z'
 labels:

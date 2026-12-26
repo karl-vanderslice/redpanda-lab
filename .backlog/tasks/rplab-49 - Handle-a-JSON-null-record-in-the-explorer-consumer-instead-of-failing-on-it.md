@@ -1,7 +1,7 @@
 ---
-id: DRAFT-12
+id: RPLAB-49
 title: Handle a JSON null record in the explorer consumer instead of failing on it
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:29Z'
 labels:

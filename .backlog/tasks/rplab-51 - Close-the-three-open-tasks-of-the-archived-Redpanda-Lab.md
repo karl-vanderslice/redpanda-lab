@@ -1,7 +1,7 @@
 ---
-id: DRAFT-14
+id: RPLAB-51
 title: Close the three open tasks of the archived Redpanda Lab
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:35Z'
 labels:

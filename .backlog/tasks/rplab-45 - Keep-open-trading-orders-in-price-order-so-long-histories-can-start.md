@@ -1,7 +1,7 @@
 ---
-id: DRAFT-8
+id: RPLAB-45
 title: Keep open trading orders in price order so long histories can start
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:15Z'
 labels:

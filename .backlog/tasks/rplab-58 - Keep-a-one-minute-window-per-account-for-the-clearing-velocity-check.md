@@ -1,7 +1,7 @@
 ---
-id: DRAFT-21
+id: RPLAB-58
 title: Keep a one-minute window per account for the clearing velocity check
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:58Z'
 labels:

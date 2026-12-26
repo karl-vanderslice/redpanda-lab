@@ -1,7 +1,7 @@
 ---
-id: DRAFT-24
+id: RPLAB-61
 title: Replace the explorer's copied HTTP helpers with the shared module
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:02:08Z'
 labels:

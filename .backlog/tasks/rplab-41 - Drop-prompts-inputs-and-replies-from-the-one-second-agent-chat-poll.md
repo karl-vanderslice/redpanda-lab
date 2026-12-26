@@ -1,7 +1,7 @@
 ---
-id: DRAFT-4
+id: RPLAB-41
 title: Drop prompts, inputs and replies from the one-second agent chat poll
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:01Z'
 labels:

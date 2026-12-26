@@ -1,7 +1,7 @@
 ---
-id: DRAFT-11
+id: RPLAB-48
 title: Evaluate all lab images in one Nix call in the check script
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:26Z'
 labels:

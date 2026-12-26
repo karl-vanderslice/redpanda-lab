@@ -1,7 +1,7 @@
 ---
-id: DRAFT-2
+id: RPLAB-39
 title: Answer unchanged state polls with an empty 304 instead of the whole history
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:00:55Z'
 labels:

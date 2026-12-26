@@ -1,7 +1,7 @@
 ---
-id: DRAFT-7
+id: RPLAB-44
 title: Stop a malformed agent-messaging event from blocking the valid one after it
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:11Z'
 labels:

@@ -1,7 +1,7 @@
 ---
-id: DRAFT-1
+id: RPLAB-38
 title: Stop SIEM incident records from growing with every event until they pass 1 MiB
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:00:52Z'
 labels:

@@ -1,7 +1,7 @@
 ---
-id: DRAFT-17
+id: RPLAB-54
 title: Shorten the repeated pass and fail blocks in the explorer test script
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:44Z'
 labels:

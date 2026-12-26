@@ -1,7 +1,7 @@
 ---
-id: DRAFT-15
+id: RPLAB-52
 title: Share the request and polling helpers across seven lab end-to-end scripts
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:39Z'
 labels:

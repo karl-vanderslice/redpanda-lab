@@ -1,7 +1,7 @@
 ---
-id: DRAFT-10
+id: RPLAB-47
 title: Push a short task list, not every transcript, to agent-messaging clients
-status: Draft
+status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:23Z'
 labels:
