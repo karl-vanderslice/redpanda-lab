@@ -4,6 +4,7 @@ title: Close the three open tasks of the archived Redpanda Lab
 status: To Do
 assignee: []
 created_date: '2026-12-25T19:01:35Z'
+updated_date: '2026-12-26T04:30:38Z'
 labels:
   - sweep-2026-12
   - backlog-triage
@@ -17,7 +18,7 @@ references:
   - >-
     .backlog/tasks/rplab-35 -
     Define-Redpanda-Lab-learning-outcomes-and-project-boundaries-with-Karl.md
-  - /tmp/sweep/p8/verdicts/misc.jsonl
+  - /home/karl/Projects/.cache/sweep-2026-12-25/site/raw/p8/verdicts/misc.jsonl
 priority: medium
 type: task
 ---
@@ -33,7 +34,7 @@ The lab is archived and kept for reference, yet three tasks are still open. None
 - `RPLAB-27` (extended polish pass, In Progress): the release was published, and its only open criterion waits on `RPLAB-13`. Suggested: close as out of scope.
 - `RPLAB-35` (learning outcomes and project boundaries, To Do): Karl's 11/13 answers made the lab reference-only, so there is nothing left to define. Suggested: close as stale.
 
-A closing comment for each task is ready in `/tmp/sweep/p8/verdicts/misc.jsonl`.
+A closing comment for each task is ready in `/home/karl/Projects/.cache/sweep-2026-12-25/site/raw/p8/verdicts/misc.jsonl`.
 
 **Win:** 3 -> 0 open tasks, so the project stops showing up as unfinished work.
 
